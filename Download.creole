@@ -1,0 +1,43 @@
+= Downloads =
+
+To download the following files you will need to [wiki:Register register].
+All you need is the source code (or pre-compiled binaries if you prefer) and the models. After downloading please look at the [wiki:Installation installation] instructions for what to do next.
+
+== Current Release ==
+
+==== Version 1.00 9/06/07 ====
+
+ * source code: [/download/candc/candc-1.00.tbz2 bzipped tar], [/download/candc/candc-1.00.tgz gzipped tar], [/download/candc/candc-1.00.zip zipped] [[BR]]
+
+ * pre-compiled binaries (do not contain Boxer):
+   * Linux (static linked) [/download/candc/candc-linux-1.00.tgz tar gzipped] (11MB)
+   * Mac OS X 10.4 (universal) [/download/candc/candc-macosxu-1.00.tgz tar gzipped] (11MB)
+   * Mac OS X 10.4 (PPC) [/download/candc/candc-macos-1.00.tgz tar gzipped] (11MB)
+   * Windows (Cygwin) ''requires Cygwin'' [/download/candc/candc-cygwin-1.00.tgz tar gzipped] (13MB)
+   * Windows (MinGW) ''stand-alone'' [/download/candc/candc-mingw-1.00.tgz tar gzipped] (12MB), [/download/candc/candc-mingw-1.00.zip zipped] (12MB)
+
+ * models trained on CCGbank 02-21 and MUC 7 [[BR]] (we've made a minor correction, so they are now version 1.02) [[BR]] [/download/candc/models-1.02.tbz2 bzipped tar] (46MB), [/download/candc/models-1.02.tgz gzipped tar] (50MB), [/download/candc/models-1.02.zip zipped] (50MB).
+
+ * Other models (optional)
+   * POS model trained on Penn Treebank 3 [[BR]] [/download/candc/ptb_pos-1.00.tbz2 bzipped tar] (6.3MB), [/download/candc/ptb_pos-1.00.tgz gzipped tar] (6.3MB), [/download/candc/ptb_pos-1.00.zip zipped] 6.3MB).
+   * chunk model trained on Penn Treebank 3 [[BR]] [/download/candc/ptb_chunk-1.00.tbz2 bzipped tar] (4.0MB), [/download/candc/ptb_chunk-1.00.tgz gzipped tar] (4.2MB), [/download/candc/ptb_chunk-1.00.zip zipped] 4.2MB).
+   * MUC 7 model (uses Penn Treebank 3 POS tags) [[BR]] [/download/candc/ptb_muc-1.00.tbz2 bzipped tar] (4.3MB), [/download/candc/ptb_muc-1.00.tgz gzipped tar] (4.1MB), [/download/candc/ptb_muc-1.00.zip zipped] 4.1MB).
+
+ * Domain-specific models
+   * Models for biomedical parsing (for description see [wiki:Biomedical Biomedical Parsing])
+     * POS model (v1.00, 1/12/09) [[BR]] [http://www.cl.cam.ac.uk/research/nl/nl-download/candc/pos_bio-1.00.tbz2 bzipped tar] (14MB), [http://www.cl.cam.ac.uk/research/nl/nl-download/candc/pos_bio-1.00.tgz gzipped tar] (15MB), [http://www.cl.cam.ac.uk/research/nl/nl-download/candc/pos_bio-1.00.zip zipped] 15MB).
+     * Supertagging model (v1.00, 1/12/09) [[BR]] [http://www.cl.cam.ac.uk/research/nl/nl-download/candc/super_bio-1.00.tbz2 bzipped tar] (40MB), [http://www.cl.cam.ac.uk/research/nl/nl-download/candc/super_bio-1.00.tgz gzipped tar] (45MB), [http://www.cl.cam.ac.uk/research/nl/nl-download/candc/super_bio-1.00.zip zipped] 45MB).
+     * markedup (comping soon) or markedup_sd file [[BR]] [http://www.cl.cam.ac.uk/research/nl/nl-download/candc/markedup_sd-1.00 markedup_sd] (v1.00, 2/12/09) 
+     * Post-processing script: grs2depbank (already current in parser 1.00) or grs2sd [[BR]] [http://www.cl.cam.ac.uk/research/nl/nl-download/candc/grs2sd-1.00 grs2sd] (v1.00, 2/12/09)
+
+== Previous Releases ==
+
+==== Version 0.96 12/09/06 ====
+
+ * source code: [/download/candc/candc-0.96.tbz2 bzipped tar], [/download/candc/candc-0.96.tgz gzipped tar], [/download/candc/candc-0.96.zip zipped]
+ * models trained on CCGbank 02-21 and MUC 7 [[BR]] [/download/candc/models-0.96.tgz gzipped tar], [/download/candc/models-0.96.zip zipped]
+
+==== Version 0.95 15/08/06 ====
+
+ * source code: [/download/candc/candc-0.95.tgz gzipped tar]
+ * models trained on CCGbank 02-21 and MUC 7 [[BR]]  [/download/candc/models-0.95.tgz gzipped tar]

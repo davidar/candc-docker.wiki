@@ -1,0 +1,80 @@
+= Bibliography =
+
+Agarwal, Rajeev and Lois Boggess. 1992. A simple but useful approach to conjunct identification. In Proceedings of ACL1992, pages 15.21.
+
+http://acl.ldc.upenn.edu/P/P92/P92-1003.pdf 
+
+::Use syntactic symmetry and semantic labelling to detect coordination in the Merck Veterinary Manual.
+
+
+----
+
+Chantree, Francis, Adam Kilgarriff, Anne de Roeck, and Alistair Wills. 2005. Disambiguating coordinations using word distribution information. In Proceedings of RANLP2005.
+
+http://www.kilgarriff.co.uk/Publications/2005-ChantreeKilgDeroeckWillis-RANLP-coords.pdf
+
+::
+
+
+
+----
+ 
+Dubey, Amit, Sturt, Patrick and Keller, Frank. 2005. Parallelism in Coordination as an Instance of Syntactic Priming: Evidence from Corpus-based Modeling. In: Proceedings of the Human Language Technology Conference and the Conference on Empirical Methods in Natural Language Processing.
+
+http://homepages.inf.ed.ac.uk/keller/papers/emnlp05.pdf
+
+::Shows evidence of syntactic symmetry in coordination.
+
+
+----
+
+Goldberg, Miriam. 1999. An unsupervised model for statistically determining coordinate phrase attachment. In Proceedings of the 37th conference on Association for Computational Linguistics, pages 610.614. Association for Computational Linguistics.
+
+http://acl.ldc.upenn.edu/P/P99/P99-1081.pdf
+
+::
+
+ 
+
+----
+ 
+Hogan, Deidre. 2007. Coordinate noun phrase disambiguation in a generative parsing model. In ANNUAL MEETING-ASSOCIATION FOR COMPUTATIONAL LINGUISTICS.
+http://acl.ldc.upenn.edu/P/P07/P07-1086.pdf
+ 
+::Incorporating symmetry and similarity information in a parser.
+ 
+
+----
+
+Kawahara Daisuke and Kurohashi Sadao. 2008. Coordination disambiguation without any similarities. In: Proceedings of the 22nd International Conference on Computational Linguistics (COLING 2008), Manchester, pp 425.432.
+
+http://kc.nict.go.jp/kawahara/paper/COLING2008.pdf
+
+::
+
+
+----
+
+Nakov, Preslav and Hearst, Marti. 2005. Using the Web as an Implicit Training Set: Application to Structural Ambiguity Resolution. In HLT/EMNLP'05.
+http://biotext.berkeley.edu/papers/hlt-emnlp05-nakov.pdf
+ 
+::Use Hearst-like patterns on noun compound coordinations.
+ 
+
+----
+
+Okumura, Akitoshi and Muraki, Kazunori. 1994. Symmetric pattern matching analysis for english coordinate structures. In Proceedings of the 4th Conference on Applied Natural Language Processing, pages 41.46. Association for Computational Linguistics.
+
+http://acl.ldc.upenn.edu/A/A94/A94-1007.pdf 
+
+::
+
+
+----
+
+Resnik, Philip. 1999. Semantic similarity in a taxonomy: An information-based measure and its application to problems of ambiguity in natural language. In Journal of Artificial Intelligence Research, 11:95.130.
+
+http://eprints.kfupm.edu.sa/64396/1/64396.pdf
+
+::
+

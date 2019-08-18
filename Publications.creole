@@ -1,0 +1,74 @@
+= Publications =
+
+== Tools ==
+
+ * James R. Curran, Stephen Clark, and Johan Bos (2007): ''Linguistically Motivated Large-Scale NLP with C&C and Boxer''. Proceedings of the ACL 2007 Demonstrations Session (ACL-07 demo), pp.33-36. [http://aclweb.org/anthology-new/P/P07/P07-2009.pdf pdf] [http://aclweb.org/anthology-new/P/P07/P07-2009.bib bib]
+
+== Parsing ==
+
+ * Laura Rimell and Stephen Clark: ''Porting a Lexicalized-Grammar Parser to the Biomedical Domain''. Journal of Biomedical Informatics, 2009.
+
+ * Laura Rimell and Stephen Clark: ''Adapting a Lexicalized-Grammar Parser to Contrasting Domains''. Proceedings of the Conference on Empirical Methods in Natural Language Processing (EMNLP-08), pp.475-484, Honolulu, Hawaii, 2008. [http://www.cl.cam.ac.uk/~sc609/pubs/emnlp08bio.pdf pdf]
+
+ * Stephen Clark and James R. Curran (2007): ''Wide-Coverage Efficient Statistical Parsing with CCG and Log-Linear Models''. Computational Linguistics, 33(4), 2007. [http://www.cl.cam.ac.uk/~sc609/pubs/cl07parser.pdf pdf]
+
+ * Stephen Clark and James R. Curran (2007): ''Perceptron Training for a Wide-Coverage Lexicalized-Grammar Parser''. Proceedings of the ACL-07 Workshop on Deep Linguistic Processing, pp.9-16, Prague, Czech Republic. [http://www.cl.cam.ac.uk/~sc609/pubs/acl07perc.pdf pdf]
+
+ * Bojan Djordjevic, James R. Curran and Stephen Clark (2007): ''Improving the Efficiency of a Wide-Coverage CCG Parser''. Proceedings of the 10th International Conference on Parsing Technology (IWPT-07), pp.39-47, Prague, Czech Republic. [http://www.cl.cam.ac.uk/~sc609/pubs/iwpt07efficiency.pdf pdf]
+
+ * Stephen Clark and James R. Curran (2006): ''Partial Training for a Lexicalized-Grammar Parser''. Proceedings of the Annual Meeting of the North American Association for Computational Linguistics (NAACL-06), pp.144-151, New York [http://www.cl.cam.ac.uk/~sc609/pubs/naacl06.pdf pdf]
+
+ * Stephen Clark and James R. Curran (2004): ''Parsing the WSJ using CCG and Log-Linear Models''. Proceedings of the 42nd Annual Meeting of the Association for Computational Linguistics (ACL-04), pp.104-111, Barcelona, Spain. [http://www.cl.cam.ac.uk/~sc609/pubs/acl04.pdf pdf]
+
+ * Stephen Clark, Mark Steedman and James R. Curran: ''Object-Extraction and Question-Parsing using CCG''. Proceedings of the SIGDAT Conference on Empirical Methods in Natural Language Processing (EMNLP-04), pp.111-118, Barcelona, Spain [http://www.cl.cam.ac.uk/~sc609/pubs/emnlp04.pdf pdf]
+
+ * Stephen Clark and James R. Curran: ''Log-Linear Models for Wide-Coverage CCG Parsing''. Proceedings of the SIGDAT Conference on Empirical Methods in Natural Language Processing (EMNLP-03), pp.97-104, Sapporo, Japan [http://www.cl.cam.ac.uk/~sc609/pubs/emnlp03.pdf pdf]
+
+ * Stephen Clark, Julia Hockenmaier and Mark Steedman: ''Building Deep Dependency Structures with a Wide-Coverage CCG Parser''. Proceedings of the 40th Annual Meeting of the Association for Computational Linguistics (ACL-02), pp.327-334, Philadephia, PA [http://www.cl.cam.ac.uk/~sc609/pubs/acl02.ps ps]
+
+== Evaluation ==
+ 
+ * Laura Rimell, Stephen Clark and Mark Steedman (2009): ''Unbounded Dependency Recovery for Parser Evaluation''. Proceedings of the Conference on Empirical Methods in Natural Language Processing (EMNLP-09), Singapore [http://www.cl.cam.ac.uk/~sc609/pubs/emnlp09.pdf pdf]
+
+ * Stephen Clark and James R. Curran (2009): ''Comparing the Accuracy of CCG and Penn Treebank Parsers''. Proceedings of the Short Papers of the Joint conference of the Association for Computational Linguistics and the Asian Federation of Natural Language Processing (ACL-IJCNLP-09), Singapore, 2009 [http://www.cl.cam.ac.uk/~sc609/pubs/acl09short.pdf pdf]
+
+ * Laura Rimell and Stephen Clark (2008): ''Constructing a Parser Evaluation Scheme''. Proceedings of the COLING workshop on Cross-Framework and Cross-Domain Parser Evaluation, pp.44-50, Manchester, UK, 2008 [http://www.cl.cam.ac.uk/~sc609/pubs/pe08rimell_constructing.pdf pdf]
+
+ * Stephen Clark and James R. Curran (2007): ''Formalism-Independent Parser Evaluation with CCG and DepBank''. Proceedings of the Annual Meeting of the Association for Computational Linguistics (ACL-07), pp.248-255, Prague, Czech Republic [http://www.cl.cam.ac.uk/~sc609/pubs/acl07parseval.pdf pdf]
+
+== Boxing ==
+
+ * Johan Bos, Stephen Clark, Mark Steedman, James R. Curran and Julia Hockenmaier (2004): ''Wide-Coverage Semantic Representations from a CCG Parser''. Proceedings of the 20th International Conference on Computational Linguistics (COLING-04), pp.1240-1246, Geneva, Switzerland. [http://www.cl.cam.ac.uk/~sc609/pubs/coling_bos04.pdf pdf] [http://www.meaningfactory.com/bos/bibtex/BosClarkSteedman2004COLING.bib bib]
+
+ * Johan Bos (2008): Wide-Coverage Semantic Analysis with Boxer. In: J. Bos, R. Delmonte (eds): Semantics in Text Processing. STEP 2008 Conference Proceedings, pp.277-286, Research in Computational Semantics, College Publications. [http://www.meaningfactory.com/bos/pubs/Bos2008STEP2.pdf pdf] [http://www.meaningfactory.com/bos/bibtex/Bos2008STEP2.bib bib]
+
+ * Johan Bos (2009): ''Towards a Large-Scale Formal Semantic Lexicon for Text Processing''. In: C. Chiarcos, R. Eckart de Castilho, M. Stede (eds): From Form to Meaning: Processing Texts Automatically. Proceedings of the Biennal GSCL Conference 2009, pp.3-14. [http://www.meaningfactory.com/bos/bibtex/Bos2009GSCL.bib bib]
+
+== Tagging ==
+
+ * James R. Curran, Stephen Clark and David Vadas (2007): ''Multi-Tagging for Lexicalized-Grammar Parsing''. Proceedings of the Joint Conference of the International Committee on Computational Linguistics and the Association for Computational Linguistics (COLING/ACL-06), pp.697-704, Sydney, Australia [http://www.cl.cam.ac.uk/~sc609/pubs/acl06.pdf pdf]
+
+ * Stephen Clark and James R. Curran (2004): ''The Importance of Supertagging for Wide-Coverage CCG Parsing''. Proceedings of the 20th International Conference on Computational Linguistics (COLING-04), pp.282-288, Geneva, Switzerland. [http://www.cl.cam.ac.uk/~sc609/pubs/coling04.pdf pdf]
+
+ * James R. Curran and Stephen Clark (2003): ''Language Independent NER using a Maximum Entropy Tagger''. Proceedings of the Seventh Conference on Natural Language Learning (CoNLL-03), pp.164-167, Edmonton, Canada. [http://www.cl.cam.ac.uk/~sc609/pubs/conll03.pdf pdf]
+
+ * James R. Curran and Stephen Clark (2003): ''Investigating GIS and Smoothing for Maximum Entropy Taggers''. Proceedings of the 11th Meeting of the European Chapter of the Association for Computational Linguistics (EACL-03), pp.91-98, Budapest, Hungary. [http://www.cl.cam.ac.uk/~sc609/pubs/eacl03.ps ps]
+
+ * Stephen Clark (2002): ''Supertagging for Combinatory Categorial Grammar''. Proceedings of the 6th International Workshop on Tree Adjoining Grammars and Related Frameworks (TAG+6), pp.19-24, Venice, Italy [http://www.cl.cam.ac.uk/~sc609/pubs/tag02.ps ps]
+
+== Applications (using C&C Tools and Boxer) ==
+
+ * Brian Harrington and Stephen Clark (2007): ''ASKNet: Automated Semantic Knowledge Network'', Proceedings of the Twenty-Second Conference on Artificial Intelligence (AAAI-07), pp.889-894, Vancouver, Canada. [http://www.cl.cam.ac.uk/~sc609/pubs/aaai07brian.pdf pdf]
+
+ * Johan Bos, James R. Curran and Edoardo Guzzetti (2007): ''The Pronto QA system at TREC-2007: harvesting hyponyms, using nominalisation patterns, and computing answer cardinality''. In: E. M. Voorhees, L. P. Buckland (eds): The Sixteenth Text RETrieval Conference, TREC 2007, pp.726-732, Gaitersburg, MD [http://www.meaningfactory.com/bos/pubs/BosCurranGuzzetti2007TREC.pdf pdf] [http://www.meaningfactory.com/bos/bibtex/BosCurranGuzzetti2007TREC.bib bib]
+
+ * Johan Bos and Katja Markert (2006): ''When logical inference helps determining textual entailment (and when it doesn't)''. In: Pascal, Proceedings of the Second Challenge Workshop, Recognizing Textual Entailment. [http://www.meaningfactory.com/bos/pubs/BosMarkert2006RTE2.pdf pdf] [http://www.meaningfactory.com/bos/bibtex/BosMarkert2006RTE2.bib bib]
+
+ * Johan Bos and Katja Markert (2005): ''Recognising Textual Entailment with Logical Inference''. Proceedings of the 2005 Conference on Empirical Methods in Natural Language Processing (EMNLP 2005), pp.628-635. [http://www.meaningfactory.com/bos/pubs/BosMarkert2005EMNLP.pdf pdf] [http://www.meaningfactory.com/bos/bibtex/BosMarkert2005EMNLP.bib bib]
+
+ * Johan Bos (2006): ''The "La Sapienza" Question Answering system at TREC-2006''. In Voorhees et al. (eds.): The Fifteenth Text RETrieval Conference, TREC 2006. [http://www.meaningfactory.com/bos/pubs/Bos2006TREC.pdf pdf] [http://www.meaningfactory.com/bos/bibtex/Bos2006TREC.bib bib]
+
+ * Johan Bos and Malvina Nissim (2006): ''Cross-Lingual Question Answering by Answer Translation''. In Peters (eds.): Working Notes of CLEF 2006. [http://www.meaningfactory.com/bos/pubs/BosNissim2006CLEF.pdf pdf] [http://www.meaningfactory.com/bos/bibtex/BosNissim2006CLEF.bib bib]
+
+ * Kisuh Ahn, Johan Bos, James R. Curran, Dave Kor, Malvina Nissim and Bonnie Webber (2005): ''Question Answering with QED at TREC-2005''.  In Voorhees and Buckland (eds.): The Fourteenth Text REtrieval Conference, TREC 2005. [http://www.meaningfactory.com/bos/pubs/AhnBosCurran2005TREC.pdf pdf] [http://www.meaningfactory.com/bos/bibtex/AhnBosCurran2005TREC.bib bib]
+

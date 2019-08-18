@@ -1,0 +1,95 @@
+= Biomedical Parsing =
+
+To run the biomedical version of the C&C Parser as described in Rimell and Clark (2008, 2009), you will need the POS model, the supertagger model, the markedup file, and the post-processing script.
+
+The models and other files are available on the [wiki:Download Download] page.
+
+=== POS Model ===
+
+POS model trained on full GENIA 3.02 corpus. To use this model with the POS tagger:
+
+{{{
+% bin/pos --model models/pos_genia
+}}}
+
+To use this model with the candc executable:
+
+{{{
+% bin/candc --pos-model models/pos_genia
+}}}
+
+where `models/pos_bio` is your copy of the POS model. For more details on running the parser see [wiki:ParserUse Using the Parser].
+
+The following changes were made to the gold-standard GENIA POS tags:
+
+ * Intra-token white space deleted
+ * Ambiguous tags converted to single tags (e.g. all instances of JJ|NN converted to NN)
+ * Two missing tags corrected
+ * Tags for quotes changed from !`` and !'' to LQU and RQU
+ * Tags for brackets changed from (), [], and {} to LRB and RRB
+
+You can also use text that is POS-tagged with another biomedical POS tagger as input to the parsing stage of the C&C pipeline, but do be aware of possible POS tag mismatches.
+
+=== Supertagger Model ===
+
+Supertagger model trained on CCGbank (Wall Street Journal) lexical categories plus ten copies of 1000 !MedLine sentences (the first 1000 of GENIA excluding article titles) manually tagged with CCG lexical categories. (Thus it is actually a hybrid newspaper-bio model.)
+
+To use this model with the parser or the candc executable:
+
+{{{
+% bin/parser --super models/pos_genia
+}}}
+
+{{{
+% bin/candc --super models/pos_genia
+}}}
+
+where `models/pos_bio` is your copy of the supertagging model.
+
+Note that there is no separate parsing model for biomedical parsing, beyond the POS and supertagging models: the parser was adapted by retraining the POS tagger and supertagger only, taking advantage of the lexicalized nature of CCG parsing. Thus you can use your existing `models/parser` model. However, to increase coverage, it is recommended that you increase the maxsupercats setting used by the parser:
+
+{{{
+% bin/parser --super models/pos_genia --parser-maxsupercats 500000
+}}}
+
+
+=== Markedup File ===
+
+The markedup file is one of the supporting files for the parser. It controls how  dependencies appear in the parser output, whether you are generating CCG dependencies or grammtical relations. The markedup file distributed with version 1.00 of the parser generates either CCG dependencies, or grammatical relations in the style of Briscoe and Carroll (2006).
+
+For our work on biomedical parsing we developed a new markedup file which generates either CCG dependencies, or grammatical relations in the Stanford Dependency format. If you want output in Stanford format, you must download the file `markedup_sd` from the [wiki:Download Download] page. You can put this file anywhere you want to, although the default location is in the directory `models/parser/cats/`. 
+
+To specify the markedup file to be used by the parser, use this option:
+
+{{{
+% bin/parser --parser-markedup models/parser/cats/markedup_sd
+}}}
+
+IMPORTANT: the conversion to Stanford Dependency format is not complete even when the `markedup_sd` file is used. You MUST still run the post-processing script (see the next section)!
+
+If you wish to generate grammatical relations in the style of Briscoe and Carroll (!DepBank) for biomedical text, you should still download the updated `markedup` file from the [wiki:Download Download] page. This is because we have used a small number of CCG lexical categories in the biomedical corpus which were not used, or were used very rarely, in CCGbank, and hence were not present in version 1.00 of the markedup file (which will result in an occasional error message during parsing). We still recommend using the appropriate post-processing script in this case.
+
+
+=== Post-Processing Script ===
+
+Clark and Curran (2007) describe how a post-processing step was used to bring the output of the parser closer to the scheme used in !DepBank. This is implemented as a python script, and its purpose is to apply some general rules related to different conventions used in CCGbank and !DepBank.
+
+There is a separate script for post-processing the output in Stanford Dependency format. Use of this script is even more CRUCIAL for Stanford output since the general rules implemented in the script affect parser accuracy even more significantly than when evaluating against !DepBank - again, because of different conventions between CCGbank and the Stanford format. Conversion to Stanford Dependency format is not complete if you skip this step.
+
+If you are using `markedup_sd` to produce grammatical relations in Stanford format, use the python script `grs2sd`.
+
+If you are using `markedup` to produce grammatical relations in Briscoe and Carroll format, use the python script `grs2depbank`.
+
+You can put the python script wherever you want, but the default location is in the directory `src/scripts/ccg/`.
+
+If you are producing CCG dependencies or Prolog output, you do not need a post-processing script.
+
+Usage of the python script:
+
+{{{
+% grs2sd --ccgbank myparsedfile 
+}}}
+
+== Additional notes ==
+
+Like the basic C&C models, the bio models include support for quotes and double quotes which are not included in CCGbank, and they use symbols for parentheses, braces and square brackets, rather than the Penn Treebank `-LRB-` and `-RRB-` etc.

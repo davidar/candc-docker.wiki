@@ -1,0 +1,6 @@
+= Boxer Output =
+
+ * Syntax of Discourse Representation Structures ([wiki:DRSs])
+ * Syntax of Segmented Discourse Representation Structures ([wiki:SDRSs])
+ * Syntax of First-Order Logic ([wiki:FOL])
+

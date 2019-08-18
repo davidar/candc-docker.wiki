@@ -1,0 +1,7 @@
+= Named Entity Recogniser =
+
+The named entity recogniser recognises the standard set of named
+entities in text: person, location, organisation, date, time, monetary
+amount. It has been trained on the MUC data. The named entity
+recogniser contains many more features than the other taggers; see
+the Curran and Clark 2003 CoNLL paper for a description of the feature set.

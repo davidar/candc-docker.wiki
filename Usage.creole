@@ -1,0 +1,13 @@
+= Using the Tools =
+
+The tools can be used in various configurations, either as stand-alone components or in a single pipeline which outputs all the grammatical and semantic information from each tool. The tools expect tokenised input in the style of CCGbank (based on the Penn Treebank), but there is some flexibility in terms of the input the tools can handle.
+
+   * [wiki:IOFormats Input/Output Formats]
+   * [wiki:Config Configurations and Command Line Arguments]
+   * [wiki:ParserUse C&C parser]
+   * [wiki:QuestionParser C&C question parser]
+   * [wiki:SOAP C&C pipeline (including SOAP server)]
+   * [wiki:boxer Boxer (semantic representations)]
+   * [wiki:Taggers C&C taggers]
+   * [wiki:Training] -- training the CCG parser from CCGbank
+   * [wiki:MarkedUp The markedup file] -- grammatical relations output

@@ -1,0 +1,167 @@
+= Demonstration =
+
+== The first Penn Treebank sentence ==
+
+{{{
+Pierre Vinken , 61 years old , will join the board as a nonexecutive director Nov. 29 .
+}}}
+
+C&C Parser:
+[/demo/demo.cgi?sentence=Pierre%20Vinken%20,%2061%20years%20old%20,%20will%20join%20the%20board%20as%20a%20nonexecutive%20director%20Nov.%2029%20. graphical]
+[/demo/demo2.cgi?printer=grs&sentence=Pierre%20Vinken%20,%2061%20years%20old%20,%20will%20join%20the%20board%20as%20a%20nonexecutive%20director%20Nov.%2029%20. grs]
+[/demo/demo2.cgi?printer=deps&sentence=Pierre%20Vinken%20,%2061%20years%20old%20,%20will%20join%20the%20board%20as%20a%20nonexecutive%20director%20Nov.%2029%20. deps]
+[/demo/demo2.cgi?printer=prolog&sentence=Pierre%20Vinken%20,%2061%20years%20old%20,%20will%20join%20the%20board%20as%20a%20nonexecutive%20director%20Nov.%2029%20. prolog]
+[/demo/demo2.cgi?printer=xml&sentence=Pierre%20Vinken%20,%2061%20years%20old%20,%20will%20join%20the%20board%20as%20a%20nonexecutive%20director%20Nov.%2029%20. xml]
+Boxer:
+[/demo/demo3.cgi?printer=graphical&sentence=Pierre%20Vinken%20,%2061%20years%20old%20,%20will%20join%20the%20board%20as%20a%20nonexecutive%20director%20Nov.%2029%20. graphical]
+[/demo/demo3.cgi?printer=prolog&sentence=Pierre%20Vinken%20,%2061%20years%20old%20,%20will%20join%20the%20board%20as%20a%20nonexecutive%20director%20Nov.%2029%20. prolog]
+[/demo/demo3.cgi?printer=xml&sentence=Pierre%20Vinken%20,%2061%20years%20old%20,%20will%20join%20the%20board%20as%20a%20nonexecutive%20director%20Nov.%2029%20. xml]
+
+== Another Penn Treebank sentence ==
+
+{{{
+The events of April through June damaged the respect and confidence which most Americans previously had for the leaders of China .
+}}}
+
+C&C Parser:
+[/demo/demo.cgi?sentence=The%20events%20of%20April%20through%20June%20damaged%20the%20respect%20and%20confidence%20which%20most%20Americans%20previously%20had%20for%20the%20leaders%20of%20China%20. graphical]
+[/demo/demo2.cgi?printer=grs&sentence=The%20events%20of%20April%20through%20June%20damaged%20the%20respect%20and%20confidence%20which%20most%20Americans%20previously%20had%20for%20the%20leaders%20of%20China%20. grs]
+[/demo/demo2.cgi?printer=deps&sentence=The%20events%20of%20April%20through%20June%20damaged%20the%20respect%20and%20confidence%20which%20most%20Americans%20previously%20had%20for%20the%20leaders%20of%20China%20. deps]
+[/demo/demo2.cgi?printer=prolog&sentence=The%20events%20of%20April%20through%20June%20damaged%20the%20respect%20and%20confidence%20which%20most%20Americans%20previously%20had%20for%20the%20leaders%20of%20China%20. prolog]
+[/demo/demo2.cgi?printer=xml&sentence=The%20events%20of%20April%20through%20June%20damaged%20the%20respect%20and%20confidence%20which%20most%20Americans%20previously%20had%20for%20the%20leaders%20of%20China%20. xml]
+Boxer:
+[/demo/demo3.cgi?printer=graphical&sentence=The%20events%20of%20April%20through%20June%20damaged%20the%20respect%20and%20confidence%20which%20most%20Americans%20previously%20had%20for%20the%20leaders%20of%20China%20. graphical]
+[/demo/demo3.cgi?printer=prolog&sentence=The%20events%20of%20April%20through%20June%20damaged%20the%20respect%20and%20confidence%20which%20most%20Americans%20previously%20had%20for%20the%20leaders%20of%20China%20. prolog]
+[/demo/demo3.cgi?printer=xml&sentence=The%20events%20of%20April%20through%20June%20damaged%20the%20respect%20and%20confidence%20which%20most%20Americans%20previously%20had%20for%20the%20leaders%20of%20China%20. xml]
+
+== Fancy coordination ==
+
+{{{
+Dr. Jekyll saw and Mr. Hyde ate a lemon .
+}}}
+
+C&C Parser:
+[/demo/demo.cgi?sentence=Dr.%20Jekyll%20saw%20and%20Mr.%20Hyde%20ate%20a%20lemon%20. graphical]
+[/demo/demo2.cgi?printer=grs&sentence=Dr.%20Jekyll%20saw%20and%20Mr.%20Hyde%20ate%20a%20lemon%20. grs]
+[/demo/demo2.cgi?printer=deps&sentence=Dr.%20Jekyll%20saw%20and%20Mr.%20Hyde%20ate%20a%20lemon%20. deps]
+[/demo/demo2.cgi?printer=prolog&sentence=Dr.%20Jekyll%20saw%20and%20Mr.%20Hyde%20ate%20a%20lemon%20. prolog]
+[/demo/demo2.cgi?printer=xml&sentence=Dr.%20Jekyll%20saw%20and%20Mr.%20Hyde%20ate%20a%20lemon%20. xml]
+Boxer:
+[/demo/demo3.cgi?printer=graphical&sentence=Dr.%20Jekyll%20saw%20and%20Mr.%20Hyde%20ate%20a%20lemon%20. graphical]
+[/demo/demo3.cgi?printer=prolog&sentence=Dr.%20Jekyll%20saw%20and%20Mr.%20Hyde%20ate%20a%20lemon%20. prolog]
+[/demo/demo3.cgi?printer=xml&sentence=Dr.%20Jekyll%20saw%20and%20Mr.%20Hyde%20ate%20a%20lemon%20. xml]
+
+== A question/answer pair ==
+
+{{{
+How many lemons did Dr Jekyll eat ?
+}}}
+
+C&C Parser:
+[/demo/qdemo.cgi?sentence=How%20many%20lemons%20did%20Dr%20Jekyll%20eat%20%3F graphical]
+[/demo/qdemo2.cgi?printer=grs&sentence=How%20many%20lemons%20did%20Dr%20Jekyll%20eat%20%3F grs]
+[/demo/qdemo2.cgi?printer=deps&sentence=How%20many%20lemons%20did%20Dr%20Jekyll%20eat%20%3F deps]
+[/demo/qdemo2.cgi?printer=prolog&sentence=How%20many%20lemons%20did%20Dr%20Jekyll%20eat%20%3F prolog]
+[/demo/qdemo2.cgi?printer=xml&sentence=How%20many%20lemons%20did%20Dr%20Jekyll%20eat%20%3F xml]
+Boxer:
+[/demo/qdemo3.cgi?printer=graphical&sentence=How%20many%20lemons%20did%20Dr%20Jekyll%20eat%20%3F graphical]
+[/demo/qdemo3.cgi?printer=prolog&sentence=How%20many%20lemons%20did%20Dr%20Jekyll%20eat%20%3F prolog]
+[/demo/qdemo3.cgi?printer=xml&sentence=How%20many%20lemons%20did%20Dr%20Jekyll%20eat%20%3F xml]
+
+{{{
+Mr. Jekyll ate four lemons and five apples .
+}}}
+
+C&C Parser:
+[/demo/demo.cgi?sentence=Mr.%20Jekyll%20ate%20four%20lemons%20and%20five%20apples%20. graphical]
+[/demo/demo2.cgi?printer=grs&sentence=Mr.%20Jekyll%20ate%20four%20lemons%20and%20five%20apples%20. grs]
+[/demo/demo2.cgi?printer=deps&sentence=Mr.%20Jekyll%20ate%20four%20lemons%20and%20five%20apples%20. deps]
+[/demo/demo2.cgi?printer=prolog&sentence=Mr.%20Jekyll%20ate%20four%20lemons%20and%20five%20apples%20. prolog]
+[/demo/demo2.cgi?printer=xml&sentence=Mr.%20Jekyll%20ate%20four%20lemons%20and%20five%20apples%20. xml]
+Boxer:
+[/demo/demo3.cgi?printer=graphical&sentence=Mr.%20Jekyll%20ate%20four%20lemons%20and%20five%20apples%20. graphical]
+[/demo/demo3.cgi?printer=prolog&sentence=Mr.%20Jekyll%20ate%20four%20lemons%20and%20five%20apples%20. prolog]
+[/demo/demo3.cgi?printer=xml&sentence=Mr.%20Jekyll%20ate%20four%20lemons%20and%20five%20apples%20. xml]
+
+== An example illustrating the semantic operators ==
+
+{{{
+A man does not talk or every man walks .
+}}}
+
+C&C Parser:
+[/demo/demo.cgi?sentence=A%20man%20does%20not%20talk%20or%20every%20man%20walks%20. graphical]
+[/demo/demo2.cgi?printer=grs&sentence=A%20man%20does%20not%20talk%20or%20every%20man%20walks%20. grs]
+[/demo/demo2.cgi?printer=deps&sentence=A%20man%20does%20not%20talk%20or%20every%20man%20walks%20. deps]
+[/demo/demo2.cgi?printer=prolog&sentence=A%20man%20does%20not%20talk%20or%20every%20man%20walks%20. prolog]
+[/demo/demo2.cgi?printer=xml&sentence=A%20man%20does%20not%20talk%20or%20every%20man%20walks%20. xml]
+Boxer:
+[/demo/demo3.cgi?printer=graphical&sentence=A%20man%20does%20not%20talk%20or%20every%20man%20walks%20. graphical]
+[/demo/demo3.cgi?printer=prolog&sentence=A%20man%20does%20not%20talk%20or%20every%20man%20walks%20. prolog]
+[/demo/demo3.cgi?printer=xml&sentence=A%20man%20does%20not%20talk%20or%20every%20man%20walks%20. xml]
+
+= Try it yourself =
+
+== C&C output for sentences ==
+
+{{{
+#!html
+<form action="/demo/demo2.cgi" method="get">
+<p>
+Enter a sentence:
+</p>
+<p>
+  <input type="text" name="sentence" value="This is a test sentence that anyone can change ." width="300" style="width: 500px" />
+</p>
+<p>
+Format: 
+  <input type="radio" name="printer" value="graphical" checked="checked"/> Graphical
+  <input type="radio" name="printer" value="grs"/> GRs
+  <input type="radio" name="printer" value="deps"/> Deps
+  <input type="radio" name="printer" value="prolog"/> Prolog
+  <input type="radio" name="printer" value="xml"/> XML
+</p>
+<p>
+Model:
+  <input type="radio" name="model" value="a" checked="checked"/> Sentences
+  <input type="radio" name="model" value="q" /> Questions
+</p>
+
+<p>
+  <input type="submit" name="submit" value="Parse!">
+</p>
+</form>
+}}}
+
+== Boxer output for sentences ==
+
+{{{
+#!html
+<form action="/demo/demo3.cgi" method="get">
+<p>
+Enter a sentence:
+</p>
+<p>
+  <input type="text" name="sentence" value="This is a test sentence that anyone can change ." width="300" style="width: 500px" />
+</p>
+<p>
+Format: 
+  <input type="radio" name="printer" value="graphical" checked="checked"/> Graphical
+  <input type="radio" name="printer" value="prolog"/> Prolog
+  <input type="radio" name="printer" value="xml"/> XML
+</p>
+<p>
+Model:
+  <input type="radio" name="model" value="a" checked="checked"/> Sentences
+  <input type="radio" name="model" value="q" /> Questions
+</p>
+<p>
+Resolve:
+  <input type="radio" name="resolve" value="yes" checked="checked"/> Yes
+  <input type="radio" name="resolve" value="no" /> No
+</p>
+<p>
+  <input type="submit" name="submit" value="Parse and Box!">
+</p>
+</form>
+}}}

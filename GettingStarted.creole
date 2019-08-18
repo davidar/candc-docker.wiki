@@ -1,0 +1,7 @@
+= Getting Started =
+
+1. First you need to register. The [wiki:Register] pages explain how to do this.
+
+2. Next you need to dowload, install and build the tools. The [wiki:Installation] pages explain how to do this.
+
+3. Now you are ready to use the tools. [wiki:Examples Here] are some simple examples. The [wiki:Usage] pages provide further detail as to how to use the tools. 

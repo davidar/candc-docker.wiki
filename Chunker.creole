@@ -1,0 +1,5 @@
+= Chunk Tagger =
+
+The chunker recognises the standard set of grammatical "chunks": NP,
+VP, PP, ADJP, ADVP, and so on. It has been trained on the CoNLL shared
+task data.

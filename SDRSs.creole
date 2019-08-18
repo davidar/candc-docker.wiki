@@ -1,0 +1,17 @@
+= Syntax of Segmented Discourse Representation Structures (SDRSs) =
+
+The Prolog syntax of Segmented DRSs is defined below in BNF. It is an extension of the definition of DRSs. An SDRS is an ordered pair of a set of labelled DRSs and a set of constraints:
+
+{{{
+<drs> ::= <basic-drs> |
+          <complex-drs> |
+          sdrs(<labels>,<constraints>) 
+
+<labels> ::= [<label>{,<label>}]
+
+<label> ::= lab(<referent>,<drs>) | sub(<label>,<label>)
+
+<constraints> ::= [] |
+                  [<rel(<referent>,<referent>,<relation>)
+                   {,<rel(<referent>,<referent>,<relation>)}]
+}}}

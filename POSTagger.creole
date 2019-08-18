@@ -1,0 +1,6 @@
+= Part of Speech Tagger =
+
+The POS tagger uses the standard set of grammatical categories from
+the Penn Treebank and, as well as being highly efficient, also has
+state-of-the-art accuracy on unseen newspaper text: over 97% per-word
+accuracy on Section 23 of the Penn Treebank.
